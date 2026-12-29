@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise 🎀</title>
+
+<style>
+body {
+  background: #ffe6f0;
+  color: #a64d79;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+button {
+  background: #e88bb5;
+  color: white;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 30px;
+  font-size: 18px;
+  margin-top: 25px;
+}
+
+#message {
+  display: none;
+  margin-top: 35px;
+  font-size: 21px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>A little surprise for you 🎀</h1>
+<p>Someone made something special for you...</p>
+
+<button onclick="showMessage()">Open your gift 💌</button>
+
+<div id="message">
+<h2>Surprise! 💗</h2>
+<p>You are someone special. Never forget that!</p>
+<p>♡ ♡ ♡</p>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
